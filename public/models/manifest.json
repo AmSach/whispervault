@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "id": "gemma-3-1b-q4",
+      "name": "Gemma 3 1B (Q4_K_M)",
+      "vram_mb": 1024,
+      "tok_per_sec_m2": 45,
+      "description": "Tiny, fast, surprisingly good for RAG summarization. Fits any 2020+ laptop."
+    },
+    {
+      "id": "llama-3.2-3b-q4",
+      "name": "Llama 3.2 3B (Q4_K_M)",
+      "vram_mb": 2300,
+      "tok_per_sec_m2": 32,
+      "description": "Higher quality answers, still tiny. The default for most users."
+    },
+    {
+      "id": "phi-3.5-mini-q4",
+      "name": "Phi-3.5-mini (Q4_K_M)",
+      "vram_mb": 2400,
+      "tok_per_sec_m2": 30,
+      "description": "Microsoft's on-device champion. Strong on reasoning and citations."
+    }
+  ],
+  "embeddings": {
+    "id": "all-MiniLM-L6-v2",
+    "dim": 384,
+    "size_mb": 23
+  }
+}
